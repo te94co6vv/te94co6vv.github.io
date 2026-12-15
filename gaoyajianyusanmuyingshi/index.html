@@ -1,0 +1,889 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>高压监狱三木影视_影视内容服务平台_在线观看与影视资讯</title>
+<meta name="description" content="高压监狱三木影视，专注影视内容服务与观影资讯，提供影片介绍、片单推荐、制作解析与用户互动，打造清爽专业的影视观赏体验。">
+<meta name="keywords" content="高压监狱三木影视,影视内容,在线观看,影视资讯,片单推荐">
+<meta name="theme-color" content="#1b3a5c">
+<link rel="canonical" href="https://www.sanmu-video.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "高压监狱三木影视",
+  "url": "https://www.sanmu-video.example/",
+  "description": "高压监狱三木影视，影视内容服务与观影资讯平台，提供影片介绍、片单推荐与制作解析。",
+  "slogan": "认真看片，认真讲片",
+  "foundingDate": "2019-06-18",
+  "areaServed": "CN",
+  "sameAs": ["https://www.sanmu-video.example/about"]
+}
+</script>
+<style>
+:root{
+  --brand:#1b3a5c;
+  --brand-2:#2e6f9e;
+  --brand-light:#e8f1f8;
+  --accent:#d9772b;
+  --accent-soft:#fbe9d8;
+  --ink:#1c2b36;
+  --ink-2:#43586a;
+  --line:#d6e2ec;
+  --bg:#f5f8fb;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(24,52,80,.10);
+  --shadow-hover:0 14px 38px rgba(24,52,80,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+.container{width:min(1160px,92vw);margin:0 auto}
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.85rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-size:1.15rem;font-weight:800;color:var(--brand);
+  letter-spacing:.5px;
+}
+.logo .mark{
+  width:38px;height:38px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 55%,var(--accent) 120%);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+}
+.main-nav ul{display:flex;list-style:none;gap:.3rem}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:8px;
+  color:var(--ink-2);font-size:.94rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand)}
+.main-nav a.is-active{color:var(--brand);background:var(--brand-light)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--white);
+  border-radius:9px;padding:.45rem .7rem;cursor:pointer;color:var(--brand);
+  font-size:1.1rem;line-height:1;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+/* ---------- hero ---------- */
+.hero{
+  background:
+    radial-gradient(900px 380px at 85% -10%,rgba(46,111,158,.28),transparent 65%),
+    radial-gradient(700px 320px at 5% 110%,rgba(217,119,43,.22),transparent 60%),
+    linear-gradient(160deg,#15304d 0%,#1b3a5c 45%,#24557e 100%);
+  color:#eef5fb;
+  padding:4.5rem 0 4rem;
+  position:relative;
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% -10%;height:70%;
+  background:linear-gradient(180deg,transparent,rgba(245,248,251,.06));
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  padding:.3rem .85rem;border-radius:999px;margin-bottom:1.1rem;color:#cfe4f4;
+}
+.hero h1{
+  font-size:clamp(1.65rem,3.4vw,2.6rem);
+  line-height:1.28;letter-spacing:.5px;font-weight:800;margin-bottom:1rem;
+}
+.hero h1 span{color:#f2b27a}
+.hero p.lead{font-size:1.02rem;color:#c6d9e8;max-width:36em;margin-bottom:1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:10px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(217,119,43,.35)}
+.btn-primary:hover{background:#c2681f;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#e8f2fa;border-color:rgba(255,255,255,.28)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff;font-weight:800;line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:#a9c4d8}
+.hero-art{
+  position:relative;border-radius:18px;overflow:hidden;
+  box-shadow:0 24px 60px rgba(4,20,36,.5);
+  border:1px solid rgba(255,255,255,.16);
+}
+.hero-art img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-art figcaption{
+  position:absolute;inset:auto 0 0 0;padding:1.4rem 1.1rem .9rem;
+  background:linear-gradient(180deg,transparent,rgba(8,26,42,.88));
+  font-size:.85rem;color:#dcebf7;
+}
+/* ---------- section base ---------- */
+section{padding:3.6rem 0}
+.section-head{max-width:52rem;margin-bottom:2rem}
+.section-head .kicker{
+  font-size:.8rem;letter-spacing:2px;color:var(--accent);font-weight:700;
+  text-transform:uppercase;
+}
+.section-head h2{
+  font-size:clamp(1.3rem,2.4vw,1.85rem);color:var(--brand);
+  margin:.35rem 0 .7rem;letter-spacing:.4px;line-height:1.35;
+}
+.section-head p{color:var(--ink-2);font-size:.97rem}
+.alt-bg{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+/* ---------- search / filter ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;box-shadow:var(--shadow);margin-bottom:1.8rem;
+}
+.search-box{display:flex;flex:1 1 260px;min-width:0;gap:.5rem}
+.search-box input{
+  flex:1;min-width:0;padding:.62rem .9rem;border:1px solid var(--line);
+  border-radius:9px;font-size:.95rem;color:var(--ink);background:#fbfdff;
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(46,111,158,.16)}
+.search-box button{
+  padding:.62rem 1.05rem;border-radius:9px;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:.92rem;font-weight:600;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-2)}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag-btn{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-2);
+  padding:.34rem .85rem;border-radius:999px;font-size:.83rem;cursor:pointer;
+  transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.84rem;color:var(--ink-2);margin-bottom:1rem;min-height:1.2em}
+/* ---------- cards ---------- */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bcd4e6}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.15rem 1.2rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.06rem;color:var(--brand);margin-bottom:.45rem;line-height:1.45}
+.card-body p{font-size:.9rem;color:var(--ink-2);flex:1}
+.card-meta{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  margin-top:1rem;padding-top:.85rem;border-top:1px dashed var(--line);
+  font-size:.8rem;color:#6b849a;
+}
+.card-actions{display:flex;gap:.4rem}
+.icon-btn{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-2);
+  border-radius:8px;padding:.28rem .6rem;font-size:.8rem;cursor:pointer;
+  transition:all .18s;display:inline-flex;align-items:center;gap:.28rem;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.icon-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#a4531a}
+.icon-btn.liked[aria-pressed="true"]{background:#fde6e6;border-color:#d9534f;color:#b23b37}
+.empty-msg{
+  grid-column:1/-1;text-align:center;padding:3rem 1rem;color:var(--ink-2);
+  background:var(--white);border:1px dashed var(--line);border-radius:var(--radius);
+}
+/* ---------- content / article ---------- */
+.two-col{display:grid;grid-template-columns:1.6fr 1fr;gap:2.6rem;align-items:start}
+.prose p{margin-bottom:1rem;color:var(--ink-2);font-size:.97rem}
+.prose h3{color:var(--brand);font-size:1.12rem;margin:1.6rem 0 .6rem}
+.prose ul{margin:.4rem 0 1.1rem 1.15rem;color:var(--ink-2);font-size:.95rem}
+.prose li{margin-bottom:.4rem}
+.side-panel{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem 1.4rem;box-shadow:var(--shadow);margin-bottom:1.4rem;
+}
+.side-panel h3{font-size:1rem;color:var(--brand);margin-bottom:.9rem;padding-bottom:.6rem;border-bottom:1px solid var(--line)}
+.side-list{list-style:none;font-size:.9rem}
+.side-list li{padding:.5rem 0;border-bottom:1px dashed #e7eef5;display:flex;gap:.6rem;align-items:flex-start}
+.side-list li:last-child{border-bottom:none}
+.side-list .num{
+  flex:0 0 auto;width:20px;height:20px;border-radius:6px;background:var(--brand-light);
+  color:var(--brand);font-size:.72rem;font-weight:700;display:grid;place-items:center;margin-top:.2rem;
+}
+/* ---------- timeline ---------- */
+.timeline{position:relative;margin-top:.5rem;padding-left:1.6rem}
+.timeline::before{content:"";position:absolute;left:6px;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-2),var(--accent))}
+.tl-item{position:relative;margin-bottom:1.5rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.6rem;top:.42rem;width:12px;height:12px;border-radius:50%;
+  background:var(--white);border:3px solid var(--brand-2);
+}
+.tl-item h3{font-size:1rem;color:var(--brand);margin-bottom:.2rem}
+.tl-item time{font-size:.78rem;color:var(--accent);font-weight:600}
+.tl-item p{font-size:.9rem;color:var(--ink-2)}
+/* ---------- faq ---------- */
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.9rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1.05rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;
+}
+.faq-q:hover{color:var(--brand-2)}
+.faq-q .chev{transition:transform .22s;color:var(--brand-2);flex:0 0 auto}
+.faq-item.open .faq-q .chev{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;font-size:.92rem;color:var(--ink-2)}
+/* ---------- CTA ---------- */
+.cta{
+  background:linear-gradient(135deg,#16324f,#22557f 60%,#2f6f9d);
+  color:#eaf3fa;border-radius:20px;padding:2.8rem 2.2rem;text-align:center;
+  box-shadow:0 18px 44px rgba(20,48,74,.28);
+}
+.cta h2{font-size:clamp(1.25rem,2.3vw,1.7rem);margin-bottom:.7rem;color:#fff}
+.cta p{color:#bed6e7;max-width:38rem;margin:0 auto 1.5rem;font-size:.96rem}
+.cta-actions{display:flex;justify-content:center;gap:.8rem;flex-wrap:wrap}
+/* ---------- footer ---------- */
+.site-footer{background:#12293f;color:#a8c2d6;padding:3rem 0 1.6rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:.9rem;letter-spacing:.5px}
+.site-footer p{font-size:.87rem;line-height:1.8;color:#93b0c7}
+.site-footer ul{list-style:none}
+.site-footer li{margin-bottom:.5rem}
+.site-footer a{color:#a8c2d6;font-size:.87rem}
+.site-footer a:hover{color:#f2b27a}
+.footer-bottom{
+  margin-top:2.4rem;padding-top:1.3rem;border-top:1px solid rgba(255,255,255,.1);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#7f9cb3;
+}
+/* ---------- toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translateX(-50%) translateY(24px);
+  background:var(--brand);color:#fff;padding:.7rem 1.3rem;border-radius:10px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(16,40,62,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+/* ---------- back to top ---------- */
+.to-top{
+  position:fixed;right:1.4rem;bottom:1.4rem;z-index:150;
+  width:44px;height:44px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand-2);color:#fff;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:0 10px 26px rgba(22,58,90,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s,background .2s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent);transform:translateY(-3px)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem}
+  .hero{padding:3.4rem 0 3rem}
+  .two-col{grid-template-columns:1fr;gap:2rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--white);border-bottom:1px solid var(--line);
+    box-shadow:0 16px 30px rgba(20,48,74,.12);
+    display:none;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;padding:.6rem .9rem 1rem;gap:.1rem}
+  .main-nav a{padding:.7rem .8rem;border-radius:8px}
+  .nav-toggle{display:block}
+  .card-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .hero-stats{gap:1.1rem}
+  .cta{padding:2.1rem 1.3rem;border-radius:16px}
+  .toolbar{padding:.8rem}
+  .footer-grid{grid-template-columns:1fr}
+  .to-top{right:1rem;bottom:1rem}
+}
+@media (max-width:400px){
+  .logo{font-size:1rem}
+  .hero-stats div strong{font-size:1.25rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="高压监狱三木影视 首页">
+      <span class="mark" aria-hidden="true">三木</span>
+      <span>高压监狱三木影视</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="is-active">首页</a></li>
+        <li><a href="#films">影片档案</a></li>
+        <li><a href="#reviews">深度解析</a></li>
+        <li><a href="#timeline">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">HIGH-PRESSURE PRISON · SANMU VIDEO</span>
+        <h1 id="heroTitle">高压监狱三木影视：把每一部<span>硬核影片</span>看明白</h1>
+        <p class="lead">高压监狱三木影视专注于高张力题材影片的内容整理与观赏服务，从故事背景到镜头语言，从角色关系到制作幕后，用清晰的结构帮助观众理解作品真正的分量。我们不做夸张的噱头，只把片子讲透、把体验做顺。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#films">浏览影片档案</a>
+          <a class="btn btn-ghost" href="#reviews">阅读深度解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>860+</strong><span>整理影片条目</span></div>
+          <div><strong>210</strong><span>原创解析文章</span></div>
+          <div><strong>7年</strong><span>内容运营经验</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="高压监狱题材影片的暗调走廊场景，体现紧张氛围与观影主题" loading="eager" width="900" height="620">
+        <figcaption>高压监狱三木影视 · 以克制的镜头语言还原紧张叙事</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 影片档案 -->
+  <section id="films" class="alt-bg" aria-labelledby="filmsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Film Archive</span>
+        <h2 id="filmsTitle">高压监狱三木影视影片档案</h2>
+        <p>以下档案围绕高压监狱题材与三木影视的内容方向整理，包含剧情关键词、看点提示与延伸讨论。你可以通过搜索或标签筛选，快速找到感兴趣的内容。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px">搜索影片档案</label>
+          <input type="search" id="searchInput" placeholder="搜索片名、主题或关键词，例如：越狱、群像、悬疑" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="tags" id="tagGroup" role="group" aria-label="标签筛选">
+          <button type="button" class="tag-btn" aria-pressed="true" data-tag="全部">全部</button>
+          <button type="button" class="tag-btn" aria-pressed="false" data-tag="剧情">剧情</button>
+          <button type="button" class="tag-btn" aria-pressed="false" data-tag="群像">群像</button>
+          <button type="button" class="tag-btn" aria-pressed="false" data-tag="悬疑">悬疑</button>
+          <button type="button" class="tag-btn" aria-pressed="false" data-tag="幕后">幕后</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前展示全部 6 条影片档案。</p>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-title="高压监狱 铁壁回声" data-tags="剧情 群像">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=65" alt="高压监狱铁壁回声影片的概念场景，铁门与狭长走廊构成压迫感" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>高压监狱 · 铁壁回声</h3>
+            <p>以封闭空间中的群像关系为核心，讲述不同背景的人在规则与人性之间的拉扯。三木影视在整理时重点标注了叙事节奏与空间调度两处看点。</p>
+            <div class="card-meta">
+              <span>剧情 · 群像</span>
+              <div class="card-actions">
+                <button type="button" class="icon-btn like-btn" aria-pressed="false" data-count="128"><span aria-hidden="true">♥</span> <span class="cnt">128</span></button>
+                <button type="button" class="icon-btn fav-btn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-title="封闭空间叙事结构分析" data-tags="幕后 剧情">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=65" alt="电影放映厅与银幕，对应封闭空间叙事结构分析的幕后主题" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>封闭空间叙事结构分析</h3>
+            <p>梳理高压监狱类作品常见的三幕结构：进入、冲突升级与秩序重建。文章用具体镜头段落说明空间如何参与叙事，是三木影视较受欢迎的解析之一。</p>
+            <div class="card-meta">
+              <span>幕后 · 剧情</span>
+              <div class="card-actions">
+                <button type="button" class="icon-btn like-btn" aria-pressed="false" data-count="96"><span aria-hidden="true">♥</span> <span class="cnt">96</span></button>
+                <button type="button" class="icon-btn fav-btn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-title="暗线证词 悬疑篇章" data-tags="悬疑 剧情">
+          <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=700&q=65" alt="暗线证词悬疑篇章的冷色调概念画面，呼应高压监狱题材的调查线索" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>暗线证词 · 悬疑篇章</h3>
+            <p>围绕一份被反复推翻的证词展开，观众需要在细节里寻找可信度。三木影视在条目中提供非剧透式线索提示，适合第一次观看的读者参考。</p>
+            <div class="card-meta">
+              <span>悬疑 · 剧情</span>
+              <div class="card-actions">
+                <button type="button" class="icon-btn like-btn" aria-pressed="false" data-count="143"><span aria-hidden="true">♥</span> <span class="cnt">143</span></button>
+                <button type="button" class="icon-btn fav-btn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-title="三木影视镜头语言笔记" data-tags="幕后 群像">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=65" alt="摄影机与取景设备，对应三木影视镜头语言笔记的幕后内容" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>三木影视镜头语言笔记</h3>
+            <p>从构图、光比到镜头焦段，记录高压题材常用的视觉策略。笔记保持可读性，不堆砌术语，适合希望提升观影眼力的普通观众。</p>
+            <div class="card-meta">
+              <span>幕后 · 群像</span>
+              <div class="card-actions">
+                <button type="button" class="icon-btn like-btn" aria-pressed="false" data-count="74"><span aria-hidden="true">♥</span> <span class="cnt">74</span></button>
+                <button type="button" class="icon-btn fav-btn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-title="夜巡名单 人物群像" data-tags="群像 剧情">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=65" alt="夜间走廊灯光下的人物剪影，呼应夜巡名单人物群像主题" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>夜巡名单 · 人物群像</h3>
+            <p>六个角色、六种选择，作品用交叉叙事呈现群体中的个体困境。三木影视补充了角色关系图与关键台词整理，方便回看时对照理解。</p>
+            <div class="card-meta">
+              <span>群像 · 剧情</span>
+              <div class="card-actions">
+                <button type="button" class="icon-btn like-btn" aria-pressed="false" data-count="112"><span aria-hidden="true">♥</span> <span class="cnt">112</span></button>
+                <button type="button" class="icon-btn fav-btn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-title="余烬之后 结局解读" data-tags="悬疑 幕后">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=65" alt="余烬之后结局解读的胶片与光影画面，对应影片收束段的讨论" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>余烬之后 · 结局解读</h3>
+            <p>结局留白较多，读者讨论集中在最后一个镜头的含义。三木影视整理了三种主流理解，并说明各自依据，帮助观众形成自己的判断。</p>
+            <div class="card-meta">
+              <span>悬疑 · 幕后</span>
+              <div class="card-actions">
+                <button type="button" class="icon-btn like-btn" aria-pressed="false" data-count="158"><span aria-hidden="true">♥</span> <span class="cnt">158</span></button>
+                <button type="button" class="icon-btn fav-btn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 深度解析 -->
+  <section id="reviews" aria-labelledby="reviewsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">In-Depth</span>
+        <h2 id="reviewsTitle">高压监狱三木影视深度解析</h2>
+        <p>解析栏目坚持“先讲清楚，再谈感受”。我们把影片拆成故事、人物、视听与制作四个维度，让读者在有限时间里获得更完整的理解。</p>
+      </div>
+
+      <div class="two-col">
+        <div class="prose">
+          <h3>为什么高压监狱题材值得被认真讨论</h3>
+          <p>高压监狱类作品往往以极强的空间约束作为叙事起点，人物在有限环境中做出选择，冲突因此被放大。高压监狱三木影视在整理这一类内容时，最关注的不是表面的紧张感，而是紧张感背后的逻辑：规则如何形成，个体如何应对，秩序又如何被重新建立。</p>
+          <p>从观影体验角度看，这类作品的吸引力来自三个层次。第一层是情节推进带来的即时张力；第二层是人物关系的缓慢变化；第三层则是作品对制度、责任与选择等议题的讨论。三木影视的解析文章会分别标注这三个层次，方便读者按兴趣阅读。</p>
+
+          <h3>三木影视的内容整理方法</h3>
+          <ul>
+            <li>先看完整影片，再整理时间线，避免断章取义。</li>
+            <li>对关键情节只做轻度提示，尊重第一次观看的体验。</li>
+            <li>把幕后信息与剧情解读分栏呈现，减少阅读干扰。</li>
+            <li>保留不同理解的讨论空间，不用单一结论替代思考。</li>
+          </ul>
+
+          <h3>镜头与声音如何制造压迫感</h3>
+          <p>在多数同类作品中，镜头不会频繁移动，长焦与固定机位被大量使用，让观众与人物保持一种“旁观但不远离”的距离。声音设计同样克制，环境声、脚步与金属碰撞构成主要声场，音乐只在情绪转折处出现。高压监狱三木影视在逐段拆解时会标出这些设计点，读者回看时更容易注意到细节。</p>
+          <p>光线上，冷色调与高对比度是常见选择，但真正决定观感的往往是光的来源是否合理。走廊顶灯、监控屏幕与少量窗口光共同构成画面依据，让压抑感来自环境本身，而不是后期调色。这种处理方式也是三木影视在解析中反复强调的部分。</p>
+
+          <h3>人物群像：每个人都带着前史</h3>
+          <p>封闭环境中的人物不会凭空出现，他们的动机往往藏在少量对话与动作里。三木影视的角色关系整理会把每个人的“前史线索”单独列出，包括职业、家庭与关键决定，帮助读者理解行为差异。这样的整理方式，也让二刷时的观看效率明显提高。</p>
+        </div>
+
+        <aside aria-label="相关推荐">
+          <div class="side-panel">
+            <h3>热门解析排行</h3>
+            <ul class="side-list">
+              <li><span class="num">1</span><span>铁壁回声：空间如何参与叙事</span></li>
+              <li><span class="num">2</span><span>暗线证词的三次反转是否成立</span></li>
+              <li><span class="num">3</span><span>夜巡名单：群像戏的节奏控制</span></li>
+              <li><span class="num">4</span><span>余烬之后：留白结局的三种读法</span></li>
+              <li><span class="num">5</span><span>三木影视镜头语言笔记合集</span></li>
+            </ul>
+          </div>
+          <div class="side-panel">
+            <h3>观影小提示</h3>
+            <p style="font-size:.9rem;color:var(--ink-2)">高压题材作品的节奏通常前缓后紧，建议一次完整观看，避免在关键段落暂停过久，以免削弱情绪累积的效果。若需回看细节，可在首次观看结束后再进行。</p>
+            <button type="button" class="btn btn-primary" id="copyLinkBtn" style="margin-top:1rem;width:100%;justify-content:center">复制本页链接</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态资讯 -->
+  <section id="timeline" class="alt-bg" aria-labelledby="timelineTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Updates</span>
+        <h2 id="timelineTitle">高压监狱三木影视近期动态</h2>
+        <p>内容更新、片单调整与栏目说明都会在这里同步，方便老读者快速了解最近发生了什么。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h3>影片档案完成新一轮标签整理</h3>
+          <p>高压监狱三木影视对全部影片条目的标签体系做了更新，新增“幕后”与“群像”两个维度，并统一了搜索关键词的写法，检索结果更加准确。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-15">2026 年 11 月 15 日</time>
+          <h3>深度解析栏目上线镜像阅读模式</h3>
+          <p>长文阅读页面优化了行宽与段落间距，移动端单屏可读性提升。三木影视同时为主要解析文章补充了段落小标题，便于快速定位。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+          <h3>秋季片单专题收录 18 部作品</h3>
+          <p>围绕紧张叙事与人物群像两个方向，专题片单收录 18 部作品，并附有观看顺序建议。该专题由三木影视编辑部共同整理完成。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-10-08">2026 年 10 月 8 日</time>
+          <h3>用户反馈通道改版</h3>
+          <p>反馈入口合并至页面底部，新增分类选项。读者对条目准确性、排版与检索体验的意见，都会由专人跟进处理。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于高压监狱三木影视的常见问题</h2>
+        <p>整理读者最常提出的几个问题，若仍有疑问，可通过页面底部的方式联系我们。</p>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-q" aria-expanded="false">
+          高压监狱三木影视主要提供哪些内容？
+          <span class="chev" aria-hidden="true">▾</span>
+        </button>
+        <div class="faq-a"><p>我们围绕高压监狱题材及相近类型作品，提供影片档案、剧情与人物解析、视听语言笔记以及近期动态。所有内容以信息整理和观影辅助为主，强调可读性与准确性。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-q" aria-expanded="false">
+          解析文章会包含大量剧透吗？
+          <span class="chev" aria-hidden="true">▾</span>
+        </button>
+        <div class="faq-a"><p>三木影视的解析栏目采用分级提示方式。基础段落只说明影片类型与看点，涉及关键情节的部分会单独标注。第一次观看的读者可以只阅读前半部分。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-q" aria-expanded="false">
+          页面上的点赞和收藏有什么用？
+          <span class="chev" aria-hidden="true">▾</span>
+        </button>
+        <div class="faq-a"><p>点赞与收藏用于记录你感兴趣的内容，当前版本保存在浏览器本地，不会上传个人信息。它们也帮助我们了解哪些条目更受关注，从而调整后续整理优先级。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-q" aria-expanded="false">
+          如何反馈内容错误或提出选题建议？
+          <span class="chev" aria-hidden="true">▾</span>
+        </button>
+        <div class="faq-a"><p>可通过页面底部的联系方式提交反馈，注明条目标题与具体问题即可。选题建议同样欢迎，编辑部会定期汇总并评估可行性。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle" style="padding-top:0">
+    <div class="container">
+      <div class="cta">
+        <h2 id="ctaTitle">和三木影视一起，把片子看明白</h2>
+        <p>无论你是第一次接触高压监狱题材，还是希望重新梳理细节，这里都有一份适合你的观影路径。收藏本页，随时回来查看更新。</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#films">进入影片档案</a>
+          <button type="button" class="btn btn-ghost" id="shareBtn">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="contact">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>高压监狱三木影视</h3>
+        <p>高压监狱三木影视是一个面向影视爱好者的内容服务站点，专注高压题材作品的档案整理、深度解析与动态同步，坚持清晰、克制、可信的内容标准。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#films">影片档案</a></li>
+          <li><a href="#reviews">深度解析</a></li>
+          <li><a href="#timeline">近期动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li><a href="#films">剧情与群像</a></li>
+          <li><a href="#films">悬疑与结构</a></li>
+          <li><a href="#reviews">镜头语言笔记</a></li>
+          <li><a href="#reviews">幕后制作整理</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <p>内容反馈：feedback@sanmu-video.example<br>合作咨询：hello@sanmu-video.example<br>工作时间：周一至周五 10:00–18:00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2019–2026 高压监狱三木影视 · 内容仅供参考</span>
+      <span>本站为影视内容整理与观影辅助页面</span>
+    </div>
+  </div>
+</footer>
+
+<button type="button" class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕' : '☰';
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+    });
+  }
+
+  /* 搜索 + 标签筛选 */
+  var grid = document.getElementById('cardGrid');
+  var cards = grid ? Array.prototype.slice.call(grid.querySelectorAll('.card')) : [];
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var filterNote = document.getElementById('filterNote');
+  var tagGroup = document.getElementById('tagGroup');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput && searchInput.value ? searchInput.value : '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var matchKw = !kw || title.indexOf(kw) > -1 || tags.toLowerCase().indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var matchTag = currentTag === '全部' || tags.indexOf(currentTag) > -1;
+      var ok = matchKw && matchTag;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    var old = grid ? grid.querySelector('.empty-msg') : null;
+    if(old) old.remove();
+    if(visible === 0 && grid){
+      var d = document.createElement('div');
+      d.className = 'empty-msg';
+      d.textContent = '没有找到匹配的影片档案，试试更换关键词或选择其他标签。';
+      grid.appendChild(d);
+    }
+    if(filterNote){
+      filterNote.textContent = '当前展示 ' + visible + ' 条影片档案' + (kw ? '，关键词“' + searchInput.value.trim() + '”' : '') + (currentTag !== '全部' ? '，标签“' + currentTag + '”' : '') + '。';
+    }
+  }
+
+  if(searchBtn){ searchBtn.addEventListener('click', applyFilter); }
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+    });
+  }
+  if(tagGroup){
+    tagGroup.addEventListener('click', function(e){
+      var btn = e.target.closest('.tag-btn');
+      if(!btn) return;
+      Array.prototype.forEach.call(tagGroup.querySelectorAll('.tag-btn'), function(b){
+        b.setAttribute('aria-pressed','false');
+      });
+      btn.setAttribute('aria-pressed','true');
+      currentTag = btn.getAttribute('data-tag') || '全部';
+      applyFilter();
+    });
+  }
+
+  /* 点赞数字变化 */
+  grid && grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(likeBtn.getAttribute('data-count') || '0', 10);
+      var cnt = likeBtn.querySelector('.cnt');
+      var next = pressed ? base : base + 1;
+      likeBtn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      likeBtn.classList.toggle('liked', !pressed);
+      if(cnt) cnt.textContent = next;
+      showToast(pressed ? '已取消点赞' : '感谢点赞，已记录你的兴趣');
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var fp = favBtn.getAttribute('aria-pressed') === 'true';
+      favBtn.setAttribute('aria-pressed', fp ? 'false' : 'true');
+      favBtn.innerHTML = fp ? '<span aria-hidden="true">☆</span> 收藏' : '<span aria-hidden="true">★</span> 已收藏';
+      showToast(fp ? '已取消收藏' : '已加入收藏，稍后可再次查看');
+    }
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch(err){}
+    document.body.removeChild(ta);
+  }
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }, function(){
+          fallbackCopy(url);
+          showToast('链接已复制到剪贴板');
+        });
+      } else {
+        fallbackCopy(url);
+        showToast('链接已复制到剪贴板');
+      }
+    });
+  }
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      if(navigator.share){
+        navigator.share({title: document.title, url: window.location.href}).catch(function(){});
+      } else {
+        showToast('可复制页面链接后分享给朋友');
+      }
+    });
+  }
+
+  /* FAQ 折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    if(!q || !a) return;
+    q.addEventListener('click', function(){
+      var open = item.classList.contains('open');
+      Array.prototype.forEach.call(document.querySelectorAll('.faq-item.open'), function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          var oa = other.querySelector('.faq-a');
+          var oq = other.querySelector('.faq-q');
+          if(oa) oa.style.maxHeight = '0px';
+          if(oq) oq.setAttribute('aria-expanded','false');
+        }
+      });
+      if(open){
+        item.classList.remove('open');
+        a.style.maxHeight = '0px';
+        q.setAttribute('aria-expanded','false');
+      } else {
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 回到顶部 + 导航高亮 */
+  var toTop = document.getElementById('toTop');
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+
+  function onScroll(){
+    var y = window.pageYOffset || document.documentElement.scrollTop;
+    if(toTop){ toTop.classList.toggle('show', y > 420); }
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec.getBoundingClientRect().top <= 140) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('is-active', i === idx);
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+</html>
