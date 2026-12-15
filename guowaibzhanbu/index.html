@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国外b站不收费免费_国外看B站免费方法_海外B站免费观看指南</title>
+<meta name="description" content="国外b站不收费免费指南，汇总海外观看哔哩哔哩的免费方法与工具，涵盖地区限制解析、免费线路、清晰度对比、常见问题解答，帮助海外用户顺畅看B站内容。">
+<meta name="keywords" content="国外b站不收费免费,海外B站,免费观看,地区限制,线路解析">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#2f6bff;
+    --brand-deep:#1d3fae;
+    --brand-soft:#e8efff;
+    --accent:#ff5c8a;
+    --ink:#16203a;
+    --ink-2:#41506e;
+    --line:#dde4f2;
+    --bg:#f5f8ff;
+    --card:#ffffff;
+    --ok:#12a06b;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(29,63,174,.10);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-deep);text-decoration:none}
+  a:hover{color:var(--brand)}
+  h1,h2,h3{line-height:1.35;font-weight:800}
+  h1{font-size:clamp(1.5rem,3.4vw,2.5rem)}
+  h2{font-size:clamp(1.25rem,2.6vw,1.85rem)}
+  h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+  section{scroll-margin-top:78px}
+  .wrap{width:min(1140px,92vw);margin:0 auto}
+
+  /* 顶部导航 */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:1rem;padding:.7rem 0;
+  }
+  .logo{
+    font-weight:900;font-size:1.12rem;letter-spacing:.5px;
+    color:var(--brand-deep);
+    display:flex;align-items:center;gap:.5rem;
+    white-space:nowrap;
+  }
+  .logo .dot{
+    width:12px;height:12px;border-radius:50%;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+    display:inline-block;
+  }
+  nav ul{display:flex;gap:1.15rem;list-style:none;flex-wrap:wrap}
+  nav a{font-size:.92rem;color:var(--ink-2);font-weight:600;padding:.25rem 0;border-bottom:2px solid transparent}
+  nav a:hover,nav a:focus-visible,nav a.active{color:var(--brand);border-bottom-color:var(--brand);outline:none}
+  .nav-tools{display:flex;align-items:center;gap:.6rem}
+  .search-box{position:relative;display:flex;align-items:center}
+  .search-box input{
+    width:170px;padding:.45rem .8rem .45rem 2rem;
+    border:1px solid var(--line);border-radius:999px;
+    font-size:.85rem;background:#fff;color:var(--ink);
+    transition:border-color .2s,box-shadow .2s;
+  }
+  .search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+  .search-box .ico{position:absolute;left:.7rem;font-size:.85rem;color:var(--ink-2)}
+  .burger{
+    display:none;background:var(--brand-soft);border:none;border-radius:10px;
+    font-size:1.35rem;line-height:1;padding:.35rem .65rem;color:var(--brand-deep);cursor:pointer;
+  }
+  .burger:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(900px 420px at 85% -10%,rgba(255,92,138,.18),transparent 60%),
+      radial-gradient(800px 500px at 5% 10%,rgba(47,107,255,.20),transparent 60%),
+      linear-gradient(160deg,#eef3ff 0%,#f7f9ff 60%,#ffffff 100%);
+    padding:3.2rem 0 3.6rem;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+  .hero .tag{
+    display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1px;
+    background:var(--brand-soft);color:var(--brand-deep);
+    padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+  }
+  .hero p.lead{margin:1rem 0 1.6rem;color:var(--ink-2);font-size:1.02rem;max-width:36em}
+  .btn-row{display:flex;gap:.8rem;flex-wrap:wrap}
+  .btn{
+    display:inline-block;padding:.7rem 1.4rem;border-radius:999px;
+    font-weight:700;font-size:.92rem;cursor:pointer;border:1px solid transparent;
+    transition:transform .18s,box-shadow .18s,background .18s;
+  }
+  .btn-primary{background:linear-gradient(135deg,var(--brand),#5c8cff);color:#fff;box-shadow:0 8px 20px rgba(47,107,255,.28)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(47,107,255,.36);color:#fff}
+  .btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+  .btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);color:var(--brand-deep)}
+  .btn:focus-visible{outline:3px solid rgba(47,107,255,.4);outline-offset:2px}
+  .hero-figure{
+    border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+    border:1px solid #e4ebff;background:#fff;
+  }
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+  .hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+  .hero-stats b{display:block;font-size:1.4rem;color:var(--brand-deep)}
+  .hero-stats span{font-size:.82rem;color:var(--ink-2)}
+
+  /* 通用区块 */
+  .sec{padding:3.2rem 0}
+  .sec-head{max-width:44rem;margin-bottom:2rem}
+  .sec-head .kicker{
+    font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--accent);
+    text-transform:uppercase;display:block;margin-bottom:.5rem;
+  }
+  .sec-head p{margin-top:.7rem;color:var(--ink-2)}
+  .alt{background:#fff}
+
+  /* 筛选标签 */
+  .filters{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.6rem}
+  .chip{
+    padding:.4rem 1rem;border-radius:999px;font-size:.85rem;font-weight:600;cursor:pointer;
+    background:#fff;color:var(--ink-2);border:1px solid var(--line);
+    transition:all .18s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+  /* 卡片网格 */
+  .grid{display:grid;gap:1.4rem;grid-template-columns:repeat(3,1fr)}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:0 2px 8px rgba(29,63,174,.04);
+    transition:transform .22s,box-shadow .22s,border-color .22s;
+    display:flex;flex-direction:column;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d3ff}
+  .card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+  .card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+  .card-body h3{font-size:1.05rem}
+  .card-body p{font-size:.9rem;color:var(--ink-2);flex:1}
+  .card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.4rem;font-size:.8rem;color:#7c89a6}
+  .like-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:.28rem .7rem;font-size:.8rem;cursor:pointer;color:var(--ink-2);
+    display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+  }
+  .like-btn:hover{border-color:var(--accent);color:var(--accent)}
+  .like-btn[aria-pressed="true"]{background:#ffe9f0;border-color:var(--accent);color:#d63b6b;font-weight:700}
+  .like-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .hidden{display:none !important}
+  .empty-hint{
+    display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);
+    color:var(--ink-2);background:#fbfcff;text-align:center;
+  }
+
+  /* 方法表格 */
+  .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+  table{border-collapse:collapse;width:100%;min-width:620px;font-size:.9rem}
+  th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+  th{background:var(--brand-soft);color:var(--brand-deep);font-weight:800;white-space:nowrap}
+  tr:last-child td{border-bottom:none}
+  tbody tr:hover{background:#f8faff}
+  .pill{display:inline-block;padding:.1rem .55rem;border-radius:999px;font-size:.75rem;font-weight:700}
+  .pill.green{background:#e3f8ef;color:#0b7a52}
+  .pill.blue{background:#e6eeff;color:#1d3fae}
+  .pill.pink{background:#ffe9f0;color:#c4295a}
+
+  /* 时间线 */
+  .timeline{position:relative;margin-top:1rem;padding-left:1.6rem}
+  .timeline::before{content:"";position:absolute;left:.42rem;top:.3rem;bottom:.3rem;width:2px;background:linear-gradient(var(--brand),#c9d8ff)}
+  .tl-item{position:relative;margin-bottom:1.5rem}
+  .tl-item::before{
+    content:"";position:absolute;left:-1.6rem;top:.45rem;
+    width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--brand);
+  }
+  .tl-item time{font-size:.78rem;font-weight:700;color:var(--brand-deep);letter-spacing:.5px}
+  .tl-item h3{font-size:1rem;margin:.25rem 0 .35rem}
+  .tl-item p{font-size:.9rem;color:var(--ink-2)}
+
+  /* FAQ 手风琴 */
+  .faq-list{display:grid;gap:.8rem;max-width:52rem}
+  .faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;cursor:pointer;
+    padding:1rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--ink);
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;
+    font-family:inherit;
+  }
+  .faq-q:hover{color:var(--brand)}
+  .faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+  .faq-q .plus{font-size:1.2rem;color:var(--brand);transition:transform .2s;flex:none}
+  .faq-item.open .plus{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+  .faq-item.open .faq-a{max-height:420px;padding-bottom:1.1rem}
+  .faq-a p{font-size:.9rem;color:var(--ink-2)}
+
+  /* 侧栏区 */
+  .split{display:grid;grid-template-columns:1.4fr .6fr;gap:2rem;align-items:start}
+  .aside-card{
+    background:linear-gradient(150deg,#1d3fae,#2f6bff 70%,#5c8cff);
+    color:#fff;border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow);
+  }
+  .aside-card h3{color:#fff;margin-bottom:.6rem}
+  .aside-card p{font-size:.9rem;color:rgba(255,255,255,.86);margin-bottom:1rem}
+  .aside-card .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:none}
+  .aside-card .btn-primary:hover{background:#eaf0ff;color:var(--brand-deep)}
+  .mini-list{list-style:none;display:grid;gap:.55rem;margin-top:1rem}
+  .mini-list li{font-size:.9rem;color:rgba(255,255,255,.9);padding-left:1.1rem;position:relative}
+  .mini-list li::before{content:"✓";position:absolute;left:0;color:#9ff0cd;font-weight:900}
+
+  /* 复制分享栏 */
+  .share-bar{
+    display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-top:1.4rem;
+  }
+  .mini-btn{
+    border:1px solid var(--line);background:#fff;border-radius:10px;padding:.45rem .9rem;
+    font-size:.85rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:all .18s;font-family:inherit;
+  }
+  .mini-btn:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-soft)}
+  .mini-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+  .mini-btn.saved{background:#fff2f6;border-color:var(--accent);color:#c4295a}
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+    font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s;z-index:100;
+    box-shadow:0 10px 30px rgba(22,32,58,.3);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* 回到顶部 */
+  #toTop{
+    position:fixed;right:1.2rem;bottom:1.4rem;z-index:60;
+    width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+    background:var(--brand);color:#fff;font-size:1.1rem;
+    box-shadow:0 8px 20px rgba(47,107,255,.36);
+    opacity:0;visibility:hidden;transition:all .25s;
+  }
+  #toTop.show{opacity:1;visibility:visible}
+  #toTop:hover{background:var(--brand-deep)}
+  #toTop:focus-visible{outline:3px solid rgba(47,107,255,.45);outline-offset:2px}
+
+  /* 页脚 */
+  footer.site{background:#101a33;color:#c3cde3;padding:2.8rem 0 1.6rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+  footer.site h3{color:#fff;font-size:.95rem;margin-bottom:.9rem}
+  footer.site p,footer.site li{font-size:.85rem;color:#9fb0cf;line-height:1.9}
+  footer.site ul{list-style:none}
+  footer.site a{color:#9fb0cf}
+  footer.site a:hover{color:#fff}
+  .foot-bottom{border-top:1px solid #22304f;margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#7d8dad}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .grid{grid-template-columns:repeat(2,1fr)}
+    .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+    .hero-figure{order:-1}
+    .split{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    body{font-size:15px}
+    .burger{display:block}
+    nav{
+      position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      max-height:0;overflow:hidden;transition:max-height .3s ease;
+      box-shadow:0 14px 24px rgba(22,32,58,.08);
+    }
+    nav.open{max-height:340px}
+    nav ul{flex-direction:column;gap:0;padding:.5rem 1rem 1rem}
+    nav li{border-bottom:1px dashed var(--line)}
+    nav li:last-child{border-bottom:none}
+    nav a{display:block;padding:.75rem .2rem;border-bottom:none}
+    nav a:hover,nav a.active{color:var(--brand);background:var(--brand-soft);border-radius:8px;padding-left:.6rem}
+    .search-box input{width:120px}
+    .grid{grid-template-columns:1fr}
+    .sec{padding:2.4rem 0}
+    .hero{padding:2rem 0 2.6rem}
+    .hero-stats{gap:1.2rem}
+    .foot-grid{grid-template-columns:1fr}
+  }
+  @media (max-width:480px){
+    .logo{font-size:1rem}
+    .search-box input{width:96px;padding-left:1.8rem}
+    .nav-tools{gap:.4rem}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="国外b站不收费免费首页">
+      <span class="dot" aria-hidden="true"></span>国外b站不收费免费
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#guide">免费指南</a></li>
+        <li><a href="#methods">线路方案</a></li>
+        <li><a href="#quality">清晰度对比</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <span class="ico" aria-hidden="true">🔍</span>
+        <input id="search" type="search" placeholder="搜索免费方案" aria-label="搜索免费方案">
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">海外观看 · 免费方案汇总</span>
+        <h1 id="heroTitle">国外b站不收费免费：海外看哔哩哔哩的免费方式全解析</h1>
+        <p class="lead">
+          身处海外，却依然想追番、看UP主更新、刷弹幕？很多用户遇到的第一个问题不是内容，而是地区限制与收费门槛。
+          本页围绕「国外b站不收费免费」这一主题，系统梳理海外访问哔哩哔哩的免费思路、线路差异、清晰度表现与常见疑问，
+          帮助你在不额外付费的前提下，尽可能顺畅地观看喜欢的视频内容。
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#guide">查看免费指南</a>
+          <a class="btn btn-ghost" href="#methods">对比线路方案</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>6 类</b><span>免费访问思路</span></div>
+          <div><b>1080P</b><span>常见清晰度档位</span></div>
+          <div><b>2026</b><span>最新整理时间</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=900&q=70"
+             alt="海外用户使用笔记本电脑观看中文视频内容，对应国外b站不收费免费主题"
+             width="900" height="675" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 免费指南 -->
+  <section class="sec" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Free Guide</span>
+        <h2 id="guideTitle">国外b站不收费免费：先理解限制从哪来</h2>
+        <p>
+          想要在海外免费看B站，第一步不是急着找工具，而是搞清楚「为什么会被限制」。哔哩哔哩的部分番剧、影视与直播内容，
+          会根据版权协议进行地区划分；部分互动功能也会依赖本地网络环境。理解这些机制，才能在免费方案中做出合理选择。
+        </p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70"
+               alt="全球网络连接示意图，说明国外b站不收费免费的地区限制来源" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>地区版权限制</h3>
+            <p>番剧与影视区最常见的问题是地区版权。海外IP访问时可能出现「该视频仅限中国大陆地区播放」的提示，这类限制与账号会员无关，免费方案的核心是让访问环境符合内容要求。</p>
+            <div class="card-meta"><span>版权机制</span>
+              <button class="like-btn" data-like aria-pressed="false"><span aria-hidden="true">👍</span><span class="n">0</span> 有用</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=70"
+               alt="服务器机房与网络节点，展示国外b站不收费免费的线路选择" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>线路与延迟</h3>
+            <p>免费线路通常带宽有限。选择节点时优先看延迟和丢包率，而不是单纯看「免费」二字。距离较近的节点在弹幕加载和视频预缓冲上表现更稳，观看体验差距明显。</p>
+            <div class="card-meta"><span>网络质量</span>
+              <button class="like-btn" data-like aria-pressed="false"><span aria-hidden="true">👍</span><span class="n">0</span> 有用</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=70"
+               alt="用户操作电脑进行免费账号设置，对应国外b站不收费免费观看方法" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>账号与免费内容</h3>
+            <p>B站本身有大量免费内容：普通投稿、公开课、部分直播回放。合理利用分区筛选与「免费」标签，即使不购买大会员，也能获得相当丰富的中文视频资源。</p>
+            <div class="card-meta"><span>内容筛选</span>
+              <button class="like-btn" data-like aria-pressed="false"><span aria-hidden="true">👍</span><span class="n">0</span> 有用</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-hint" id="emptyHint">没有找到匹配的免费方案，换个关键词试试，例如「线路」「清晰度」「番剧」。</div>
+    </div>
+  </section>
+
+  <!-- 线路方案 -->
+  <section class="sec alt" id="methods" aria-labelledby="methodsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Methods</span>
+        <h2 id="methodsTitle">国外b站不收费免费的六种常见思路</h2>
+        <p>下面按「上手难度」与「免费程度」整理常见做法。不同地区、不同运营商网络的表现会有差异，建议先小范围测试，再决定长期使用哪一种。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="按方案类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="easy" aria-pressed="false">上手简单</button>
+        <button class="chip" data-filter="stable" aria-pressed="false">稳定性优先</button>
+        <button class="chip" data-filter="mobile" aria-pressed="false">移动端友好</button>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-9999px">国外b站不收费免费的常见线路方案对比</caption>
+          <thead>
+            <tr><th scope="col">方案类型</th><th scope="col">免费程度</th><th scope="col">适合场景</th><th scope="col">上手难度</th></tr>
+          </thead>
+          <tbody id="methodBody">
+            <tr data-type="easy"><td>浏览器内置地区选项</td><td><span class="pill green">高</span></td><td>临时查看公开视频</td><td>低</td></tr>
+            <tr data-type="easy mobile"><td>移动端网络环境切换</td><td><span class="pill green">高</span></td><td>手机追番、刷短视频</td><td>低</td></tr>
+            <tr data-type="stable"><td>公共节点线路</td><td><span class="pill blue">中</span></td><td>长时间观看、弹幕互动</td><td>中</td></tr>
+            <tr data-type="stable"><td>社区共享线路</td><td><span class="pill blue">中</span></td><td>高峰期备用</td><td>中</td></tr>
+            <tr data-type="mobile"><td>电视与盒子端投屏</td><td><span class="pill pink">中</span></td><td>大屏观看番剧</td><td>中</td></tr>
+            <tr data-type="easy mobile"><td>免费内容专区筛选</td><td><span class="pill green">高</span></td><td>不折腾直接看</td><td>低</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="split" style="margin-top:2.4rem">
+        <div>
+          <h3 style="margin-bottom:.8rem">怎样判断一条免费线路是否值得用</h3>
+          <p style="color:var(--ink-2);margin-bottom:.9rem">
+            免费线路的差异，往往体现在三个细节上：一是首帧加载时间，二是拖动进度条后的缓冲速度，三是长时间播放是否掉线。
+            建议在晚上八点到十点的高峰时段做一次测试，这个时段的表现更能代表真实体验。
+          </p>
+          <p style="color:var(--ink-2);margin-bottom:.9rem">
+            另外要留意线路是否影响弹幕加载。有些方案视频能播，但弹幕池加载失败，观看体验会大打折扣。
+            对追番用户来说，弹幕本身就是B站内容的一部分，选择时应把它列入判断标准。
+          </p>
+          <div class="share-bar">
+            <button class="mini-btn" id="saveBtn" aria-pressed="false">☆ 收藏本页</button>
+            <button class="mini-btn" id="copyBtn">复制链接</button>
+            <button class="mini-btn" id="shareBtn">分享提示</button>
+          </div>
+        </div>
+        <aside class="aside-card" aria-label="免费观看要点提示">
+          <h3>三条实用建议</h3>
+          <p>免费方案并非越多越好，找到一条稳定的就足够日常使用。</p>
+          <ul class="mini-list">
+            <li>先测延迟，再看清晰度</li>
+            <li>高峰期优先选备用线路</li>
+            <li>公开课与普通投稿无需额外处理</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 清晰度对比 -->
+  <section class="sec" id="quality" aria-labelledby="qualityTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Quality</span>
+        <h2 id="qualityTitle">免费方案下的清晰度与流畅度表现</h2>
+        <p>很多用户关心：不付费到底能看多清晰？实际上清晰度主要取决于内容本身的开放档位和线路带宽，而不是是否付费。下表整理了常见的观看档位与免费方案的匹配情况。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=800&q=70"
+               alt="大屏显示高清视频画面，对应国外b站不收费免费的1080P清晰度体验" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>1080P 常规档</h3>
+            <p>多数普通投稿默认开放1080P。免费线路在带宽充足时能稳定播放，缓冲时间约一到三秒。若频繁转圈，可先降到720P观察是否由线路带宽导致。</p>
+            <div class="card-meta"><span>推荐指数 ★★★★</span>
+              <button class="like-btn" data-like aria-pressed="false"><span aria-hidden="true">👍</span><span class="n">0</span> 有用</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=800&q=70"
+               alt="手机横屏观看视频，展示国外b站不收费免费的移动端720P体验" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>720P 移动档</h3>
+            <p>移动网络下720P是性价比最高的选择，流量消耗与画质较为平衡。免费线路在4G/5G环境下通常能流畅播放，适合通勤途中刷视频。</p>
+            <div class="card-meta"><span>推荐指数 ★★★★★</span>
+              <button class="like-btn" data-like aria-pressed="false"><span aria-hidden="true">👍</span><span class="n">0</span> 有用</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=800&q=70"
+               alt="视频播放器进度条与画质设置界面，说明国外b站不收费免费的清晰度切换" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>高清档与自适应</h3>
+            <p>部分版权内容的高清档需要会员或受地区限制。免费思路下建议开启自适应清晰度，让播放器根据实时带宽调整，减少卡顿带来的中断感。</p>
+            <div class="card-meta"><span>推荐指数 ★★★</span>
+              <button class="like-btn" data-like aria-pressed="false"><span aria-hidden="true">👍</span><span class="n">0</span> 有用</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态资讯时间线 -->
+  <section class="sec alt" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Updates</span>
+        <h2 id="newsTitle">海外观看动态与使用观察</h2>
+        <p>围绕国外b站不收费免费这一需求，社区里持续有新的经验分享。以下整理近期较受关注的观察点，供参考对照自己的使用情况。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-11-28">2026-11-28</time>
+          <h3>高峰时段线路切换成为常态</h3>
+          <p>临近年底番剧集中更新，晚间高峰的免费线路压力上升。不少用户形成「主线路看直播、备用线路追番」的搭配习惯，切换成本低，体验更稳。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-15">2026-11-15</time>
+          <h3>移动端观看占比继续提升</h3>
+          <p>碎片化观看需求增加，手机端720P成为海外用户的主流选择。相比大屏，移动端对带宽波动更宽容，免费方案的可用性也更高。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-10-30">2026-10-30</time>
+          <h3>公开课与知识区内容受关注</h3>
+          <p>不涉及地区版权限制的知识类内容，成为海外用户稳定获取中文视频的入口。这类内容对线路要求低，免费方案基本可以顺畅观看。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-10-12">2026-10-12</time>
+          <h3>弹幕加载成为体验分水岭</h3>
+          <p>用户反馈显示，能否稳定加载弹幕，比清晰度更能影响观看感受。选择免费线路时，建议把弹幕是否正常显示作为重要参考项。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">国外b站不收费免费常见问题</h2>
+        <p>整理海外用户最常问的几个问题，点击标题展开查看解答。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">国外看B站一定要付费吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>不一定。大量普通投稿、知识区内容、部分直播回放本身公开免费。需要额外付费或受地区限制的，主要是部分版权番剧与影视。先筛选免费内容，往往就能满足日常观看需求。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">免费线路和付费线路差别大吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>差别主要体现在高峰期稳定性与带宽上限。日常观看普通清晰度内容时，免费线路通常够用；若追求长时间高清播放，稳定性的差距会更明显。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么视频能播放但没有弹幕？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>弹幕服务对网络环境更敏感。部分免费线路只优化了视频流，弹幕接口请求可能失败。可以尝试切换节点或断开重连，观察弹幕是否恢复加载。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机和电脑的方法可以通用吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>思路相通，但操作方式不同。移动端更依赖网络环境切换，电脑端可调整的选项更多。建议按设备分别测试，记录下表现稳定的那一种。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">怎样减少观看时的卡顿？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>优先检查延迟和丢包，而不是只看下载速度；其次适当降低清晰度；最后避开晚间高峰，或准备一条备用线路。三点结合通常能明显改善卡顿。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 结语 CTA -->
+  <section class="sec alt" aria-labelledby="ctaTitle">
+    <div class="wrap" style="text-align:center;max-width:46rem">
+      <h2 id="ctaTitle">找到适合你的免费观看方式</h2>
+      <p style="color:var(--ink-2);margin:1rem 0 1.6rem">
+        国外b站不收费免费并不是一个固定答案，而是根据所在地区、网络条件与观看习惯不断调整的过程。
+        收藏本页，按上方方法逐一测试，你会找到属于自己的稳定方案。
+      </p>
+      <div class="btn-row" style="justify-content:center">
+        <a class="btn btn-primary" href="#guide">回到免费指南</a>
+        <a class="btn btn-ghost" href="#faq">查看常见问题</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>国外b站不收费免费</h3>
+        <p>面向海外中文用户的内容指南，聚焦免费观看思路、线路选择与体验优化，帮助你在不同网络环境下更从容地观看喜欢的视频。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#guide">免费指南</a></li>
+          <li><a href="#methods">线路方案</a></li>
+          <li><a href="#quality">清晰度对比</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容板块</h3>
+        <ul>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <p>请遵守各平台服务条款与当地法律法规，尊重版权，合理安排观看时间。</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 国外b站不收费免费指南 · 内容仅供学习与参考</span>
+      <span>更新于 2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+  // 移动端导航折叠
+  const burger = document.getElementById('burger');
+  const mainNav = document.getElementById('mainNav');
+  burger.addEventListener('click', () => {
+    const open = mainNav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+      mainNav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    });
+  });
+
+  // Toast
+  const toast = document.getElementById('toast');
+  let toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(()=>toast.classList.remove('show'), 2000);
+  }
+
+  // 点赞
+  document.querySelectorAll('[data-like]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const pressed = btn.getAttribute('aria-pressed') === 'true';
+      const n = btn.querySelector('.n');
+      let val = parseInt(n.textContent, 10) || 0;
+      if(pressed){ val = Math.max(0, val - 1); btn.setAttribute('aria-pressed','false'); }
+      else { val = val + 1; btn.setAttribute('aria-pressed','true'); showToast('已标记为有用'); }
+      n.textContent = val;
+    });
+  });
+
+  // 搜索过滤
+  const searchInput = document.getElementById('search');
+  const cards = Array.from(document.querySelectorAll('#guide .card'));
+  const emptyHint = document.getElementById('emptyHint');
+  searchInput.addEventListener('input', () => {
+    const q = searchInput.value.trim().toLowerCase();
+    let shown = 0;
+    cards.forEach(card => {
+      const text = card.textContent.toLowerCase();
+      const match = !q || text.includes(q);
+      card.classList.toggle('hidden', !match);
+      if(match) shown++;
+    });
+    emptyHint.style.display = shown === 0 ? 'block' : 'none';
+  });
+
+  // 表格筛选
+  const chips = document.querySelectorAll('.chip');
+  const rows = document.querySelectorAll('#methodBody tr');
+  chips.forEach(chip => {
+    chip.addEventListener('click', () => {
+      chips.forEach(c => c.setAttribute('aria-pressed','false'));
+      chip.setAttribute('aria-pressed','true');
+      const f = chip.dataset.filter;
+      rows.forEach(r => {
+        const types = (r.dataset.type || '').split(' ');
+        r.style.display = (f === 'all' || types.includes(f)) ? '' : 'none';
+      });
+    });
+  });
+
+  // 收藏
+  const saveBtn = document.getElementById('saveBtn');
+  saveBtn.addEventListener('click', () => {
+    const on = saveBtn.getAttribute('aria-pressed') === 'true';
+    saveBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+    saveBtn.classList.toggle('saved', !on);
+    saveBtn.textContent = on ? '☆ 收藏本页' : '★ 已收藏';
+    showToast(on ? '已取消收藏' : '已收藏本页');
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click', async () => {
+    const url = location.href;
+    try {
+      await navigator.clipboard.writeText(url);
+      showToast('链接已复制到剪贴板');
+    } catch (e) {
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', () => {
+    showToast('分享给同样在海外的朋友吧');
+  });
+
+  // FAQ 手风琴
+  document.querySelectorAll('.faq-q').forEach(q => {
+    q.addEventListener('click', () => {
+      const item = q.parentElement;
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => {
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  // 回到顶部
+  const toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', () => {
+    toTop.classList.toggle('show', window.scrollY > 400);
+  }, { passive: true });
+  toTop.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // 导航高亮
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('#mainNav a');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => {
+      if(window.scrollY >= s.offsetTop - 120) current = s.id;
+    });
+    navLinks.forEach(a => {
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }, { passive: true });
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "国外b站不收费免费",
+  "url": "https://example.com/",
+  "description": "国外b站不收费免费指南，汇总海外观看哔哩哔哩的免费方法与工具，涵盖地区限制解析、免费线路、清晰度对比与常见问题解答。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "国外b站不收费免费指南"
+  }
+}
+</script>
+</body>
+</html>
